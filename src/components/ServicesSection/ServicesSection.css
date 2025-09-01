@@ -1,0 +1,142 @@
+.services-section {
+  padding: 8rem 0;
+  background: var(--white);
+}
+
+.section-title {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 5rem;
+  letter-spacing: -1px;
+  color: var(--text-dark);
+}
+
+.service-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5rem;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.card-content {
+  padding: 2rem 0;
+}
+
+.card-icon {
+  font-size: 4rem;
+  margin-bottom: 2rem;
+  display: block;
+  line-height: 1;
+}
+
+.card-content h3 {
+  font-size: clamp(2rem, 4vw, 2.5rem);
+  font-weight: 700;
+  color: var(--primary-orange);
+  margin-bottom: 2rem;
+  letter-spacing: -1px;
+}
+
+.card-content p {
+  font-size: clamp(1rem, 2vw, 1.2rem);
+  line-height: 1.8;
+  margin-bottom: 2.5rem;
+  color: #555;
+  font-weight: 400;
+}
+
+.card-image {
+  background: var(--primary-orange);
+  border-radius: 25px;
+  padding: 2.5rem;
+  overflow: hidden;
+  transition: all 0.4s ease;
+  box-shadow: var(--shadow);
+  cursor: pointer;
+}
+
+.card-image:hover {
+  transform: scale(1.02) rotate(1deg);
+  box-shadow: var(--shadow-hover);
+}
+
+.card-image img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 20px;
+  transition: transform 0.4s ease;
+}
+
+.card-image:hover img {
+  transform: scale(1.05);
+}
+
+.learn-more {
+  background: transparent;
+  color: var(--primary-orange);
+  border: 2px solid var(--primary-orange);
+  padding: 0.8rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8rem;
+  transition: all 0.3s ease;
+  font-family: 'Inter', sans-serif;
+  text-decoration: none;
+}
+
+.learn-more:hover {
+  background: var(--primary-orange);
+  color: white;
+  transform: translateX(8px);
+}
+
+.learn-more:active {
+  transform: translateX(4px);
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .service-card {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+    text-align: center;
+  }
+  
+  .services-section {
+    padding: 6rem 0;
+  }
+  
+  .card-image {
+    padding: 2rem;
+  }
+  
+  .card-image img {
+    height: 280px;
+  }
+}
+
+@media (max-width: 480px) {
+  .services-section {
+    padding: 5rem 0;
+  }
+  
+  .section-title {
+    margin-bottom: 3rem;
+  }
+  
+  .card-content {
+    padding: 1rem 0;
+  }
+  
+  .card-image {
+    padding: 1.5rem;
+  }
+}
